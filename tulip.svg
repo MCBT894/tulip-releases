@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>Tulip</title>
+  <defs>
+    <linearGradient id="bloom" gradientUnits="userSpaceOnUse" x1="46" y1="5" x2="78" y2="120">
+      <stop stop-color="#69c9f3"/>
+      <stop offset=".52" stop-color="#379fe0"/>
+      <stop offset="1" stop-color="#256ac6"/>
+    </linearGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#39acb7"/>
+      <stop offset=".68" stop-color="#56bd80"/>
+    </linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#39acb7"/>
+      <stop offset=".68" stop-color="#26a571"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#bloom)" transform="translate(24.96 14) scale(0.61)">
+    <path d="M45 24Q51 15 61 7Q64 4 67 7Q77 15 83 24Q72 33 64 42Q56 33 45 24Z"/>
+    <path d="M12 18Q12 12 18 15Q41 28 58.5 48Q34 76 32 109A52 52 0 0 1 12 68Z"/>
+    <path d="M116 68A52 52 0 0 1 41 114.64C41 76 72 36 110 15Q116 12 116 18Z"/>
+  </g>
+  <path fill="url(#left)" d="M64 3A61 61 0 0 0 64 125Q55 81 13 76Q10.5 75.5 10 73A55 55 0 0 1 64 7.56Z"/>
+  <path fill="url(#right)" d="M64 3A61 61 0 0 1 64 125Q73 81 115 76Q117.5 75.5 118 73A55 55 0 0 0 64 7.56h-0.5V3Z"/>
+</svg>
